@@ -2,7 +2,7 @@
 
 A turn-based RPG for the Game Boy Advance, set on the inside of a hollow world. I'm designing and building it solo.
 
-**Download:** [`build/project_solarfly_gba.gba`](build/project_solarfly_gba.gba) (build of 16 November 2026)
+**Download:** [`build/project_solarfly_gba.gba`](build/project_solarfly_gba.gba) (build of 8 December 2026)
 **More about it:** [msrpblgn.github.io/projects/solarfly](https://msrpblgn.github.io/projects/solarfly/)
 
 This is a playable prototype, not a finished game. The source code is not public.
